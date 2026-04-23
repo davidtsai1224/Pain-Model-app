@@ -1,1 +1,21 @@
-
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>Michel 解剖互動藝術</title>
+    <style>
+        body { margin: 0; background-color: #050505; color: white; overflow: hidden; }
+        #app-canvas { width: 100vw; height: 100vh; }
+        #ui-panel { position: absolute; top: 20px; left: 20px; z-index: 10; }
+        button { padding: 10px; cursor: pointer; background: #222; color: #0ff; border: 1px solid #0ff; }
+    </style>
+</head>
+<body>
+    <div id="ui-panel">
+        <h2>軀幹解剖層級</h2>
+        <button onclick="window.toggleFascia()">切換筋膜層 (Fascia)</button>
+    </div>
+    <div id="app-canvas"></div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
